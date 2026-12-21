@@ -1,0 +1,10 @@
+{
+  "timeout": 3,
+  "retries": 3,
+  "targets": [
+    {"type": "http", "url": "http://127.0.0.1:8088/health"},
+    {"type": "http", "url": "http://127.0.0.1:8088/notfound"},
+    {"type": "tcp", "host": "127.0.0.1", "port": 22},
+    {"type": "tcp", "host": "127.0.0.1", "port": 9999}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "disk_warn_percent": 80,
+  "mem_warn_percent": 80,
+  "services": ["ssh", "nginx"]
+}

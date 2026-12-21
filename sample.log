@@ -1,0 +1,5 @@
+192.168.207.1 - - [17/Dec/2026:12:00:01 +0800] "GET /api/orders HTTP/1.1" 200 120 "-" "curl/8.5"
+192.168.207.1 - - [17/Dec/2026:12:00:02 +0800] "GET /api/orders HTTP/1.1" 502 157 "-" "curl/8.5"
+10.0.0.5 - - [17/Dec/2026:12:00:03 +0800] "POST /api/pay HTTP/1.1" 503 88 "-" "curl/8.5"
+192.168.207.1 - - [17/Dec/2026:12:00:04 +0800] "GET /missing HTTP/1.1" 404 42 "-" "curl/8.5"
+BROKEN LINE WITHOUT NGINX FORMAT
